@@ -1,0 +1,901 @@
+{
+  "type": "flopack",
+  "version": "1.6.0",
+  "created": "2026-07-22T16:00:20.871Z",
+  "flags": {
+    "auto-transform": true,
+    "looseBooleans": true,
+    "looseStrings": true,
+    "looseNulls": true
+  },
+  "data": {
+    "flos": {
+      "15120703-1c86-4345-aeba-38b395ec65cd": {
+        "id": "15120703-1c86-4345-aeba-38b395ec65cd",
+        "name": "TestFlow",
+        "description": "",
+        "data": {
+          "id": null,
+          "uuid": "15120703-1c86-4345-aeba-38b395ec65cd",
+          "display": {
+            "preview": [
+              {
+                "module": "string",
+                "name": "compose",
+                "kernel": true
+              },
+              {
+                "module": "control",
+                "name": "comment",
+                "kernel": true
+              },
+              {
+                "module": "githubfga_7d6c6e7a159145c184e7db1b128f5693",
+                "name": "createARelease",
+                "kernel": false
+              },
+              {
+                "module": "control",
+                "name": "callable",
+                "kernel": true
+              }
+            ],
+            "eventConnecterName": "Compose",
+            "isCallable": true,
+            "isPublishable": false,
+            "collapsedMethods": {
+              "defaultState": "expanded",
+              "overrides": []
+            }
+          },
+          "tree": {
+            "id": 3,
+            "name": "empty",
+            "description": "This flow has been build w/o a tree and uses the newer, async, Addressing module."
+          },
+          "methods": [
+            {
+              "joins": {},
+              "address": "root:kernel:string:0.0.1:compose",
+              "parents": {
+                "version": {
+                  "address": "root:kernel:string:0.0.1",
+                  "key": "0.0.1",
+                  "data": {
+                    "name": "0.0.1"
+                  }
+                },
+                "channel": {
+                  "address": "root:kernel:string",
+                  "key": "string",
+                  "data": {
+                    "name": "string"
+                  }
+                }
+              },
+              "uuid": "QZivnijZ2",
+              "branches": {},
+              "node": {
+                "key": "compose",
+                "data": {
+                  "name": "Compose"
+                },
+                "model": {
+                  "type": "method",
+                  "_v": 2,
+                  "key": "compose",
+                  "executable": false,
+                  "displayed": true,
+                  "async": false,
+                  "cooperative": false,
+                  "mirrored": false,
+                  "inlined": false,
+                  "dependencies": [],
+                  "timeout": 90000,
+                  "idempotent": false,
+                  "monitor": false,
+                  "webhook": false,
+                  "webhookList": false,
+                  "webhookConditions": false,
+                  "mobile": false,
+                  "hooks": {},
+                  "policy": {
+                    "error": {
+                      "type": "finish"
+                    }
+                  },
+                  "metadata": {
+                    "id": null,
+                    "name": "Compose",
+                    "description": "Enter free form text and optionally drag fields into your text like a mail merge."
+                  },
+                  "meta": {},
+                  "config": null,
+                  "partnerChannelKeys": null,
+                  "inputs": {
+                    "extensible": true,
+                    "rules": {
+                      "*": {
+                        "types": [
+                          "string"
+                        ],
+                        "collection": false
+                      }
+                    },
+                    "data": {
+                      "pDDHNnI1-": {
+                        "id": "pDDHNnI1-",
+                        "group": null,
+                        "key": "_text_",
+                        "value": {
+                          "type": "string",
+                          "collection": false,
+                          "data": "Hello World",
+                          "available": [],
+                          "error": false
+                        },
+                        "required": true,
+                        "ref": false,
+                        "metadata": {
+                          "index": 0
+                        },
+                        "flags": "d"
+                      }
+                    }
+                  },
+                  "outputs": {
+                    "extensible": false,
+                    "data": {
+                      "KbPKOghUVr": {
+                        "id": "KbPKOghUVr",
+                        "group": null,
+                        "key": "output",
+                        "value": {
+                          "type": "string",
+                          "collection": false,
+                          "data": ""
+                        },
+                        "ref": false,
+                        "metadata": {
+                          "index": 0
+                        }
+                      }
+                    }
+                  },
+                  "runtime": {}
+                }
+              },
+              "pins": {}
+            },
+            {
+              "joins": {},
+              "address": "root:kernel:control:0.0.1:comment",
+              "parents": {
+                "version": {
+                  "address": "root:kernel:control:0.0.1",
+                  "key": "0.0.1",
+                  "data": {
+                    "name": "0.0.1"
+                  }
+                },
+                "channel": {
+                  "address": "root:kernel:control",
+                  "key": "control",
+                  "data": {
+                    "name": "control"
+                  }
+                }
+              },
+              "uuid": "rlmOvlN1_",
+              "branches": {},
+              "node": {
+                "key": "comment",
+                "data": {
+                  "name": "Comment"
+                },
+                "model": {
+                  "type": "method",
+                  "_v": 2,
+                  "key": "comment",
+                  "executable": false,
+                  "displayed": true,
+                  "async": false,
+                  "cooperative": false,
+                  "mirrored": false,
+                  "inlined": false,
+                  "dependencies": [],
+                  "timeout": 90000,
+                  "idempotent": false,
+                  "monitor": false,
+                  "webhook": false,
+                  "webhookList": false,
+                  "webhookConditions": false,
+                  "mobile": false,
+                  "hooks": {},
+                  "policy": {
+                    "error": {
+                      "type": "finish"
+                    }
+                  },
+                  "metadata": {
+                    "id": null,
+                    "name": "Comment",
+                    "description": "Leave a comment."
+                  },
+                  "meta": {},
+                  "config": null,
+                  "partnerChannelKeys": null,
+                  "inputs": {
+                    "extensible": false,
+                    "data": {}
+                  },
+                  "outputs": {
+                    "extensible": false,
+                    "data": {}
+                  },
+                  "runtime": {},
+                  "display": {},
+                  "comments": {
+                    "title": "TEST",
+                    "markdown": "123"
+                  }
+                }
+              },
+              "pins": {}
+            },
+            {
+              "joins": {},
+              "address": "root:channels:http:githubfga_7d6c6e7a159145c184e7db1b128f5693:0.2.0:createARelease",
+              "parents": {
+                "version": {
+                  "address": "root:channels:http:githubfga_7d6c6e7a159145c184e7db1b128f5693:0.2.0",
+                  "key": "0.2.0",
+                  "data": {
+                    "name": "0.2.0",
+                    "id": 57241
+                  }
+                },
+                "channel": {
+                  "address": "root:channels:http:githubfga_7d6c6e7a159145c184e7db1b128f5693",
+                  "key": "githubfga_7d6c6e7a159145c184e7db1b128f5693",
+                  "data": {
+                    "name": "githubfga_7d6c6e7a159145c184e7db1b128f5693",
+                    "id": 50738
+                  }
+                }
+              },
+              "uuid": "aby4ExE7E",
+              "branches": {},
+              "node": {
+                "key": "createARelease",
+                "data": {
+                  "name": "Create a release"
+                },
+                "model": {
+                  "type": "method",
+                  "_v": 2,
+                  "key": "createARelease",
+                  "executable": true,
+                  "displayed": true,
+                  "async": true,
+                  "cooperative": false,
+                  "mirrored": false,
+                  "compat": false,
+                  "inlined": false,
+                  "dependencies": [],
+                  "timeout": 30000,
+                  "idempotent": false,
+                  "monitor": false,
+                  "webhook": false,
+                  "webhookList": false,
+                  "webhookConditions": false,
+                  "mobile": false,
+                  "hooks": {},
+                  "policy": {
+                    "error": {
+                      "type": "finish"
+                    }
+                  },
+                  "metadata": {
+                    "id": 123414,
+                    "name": "Create a release",
+                    "description": null
+                  },
+                  "meta": {},
+                  "config": "0795d6ca-ae06-413e-bd32-0aab37e20502",
+                  "partnerChannelKeys": null,
+                  "inputs": {
+                    "extensible": false,
+                    "rules": {},
+                    "groupRules": {
+                      "Inputs": {
+                        "extensible": false,
+                        "reserved": {},
+                        "index": 0,
+                        "type": "object"
+                      }
+                    },
+                    "data": {
+                      "iTRN1c8c-q": {
+                        "id": "iTRN1c8c-q",
+                        "group": "Inputs",
+                        "key": "branch_8JDWZD",
+                        "value": {
+                          "error": false,
+                          "proxy": false,
+                          "check": false,
+                          "type": "string",
+                          "collection": false,
+                          "data": "",
+                          "available": [
+                            "string"
+                          ]
+                        },
+                        "required": false,
+                        "ref": false,
+                        "metadata": {
+                          "displayname": "Branch",
+                          "index": 0,
+                          "optional": false
+                        },
+                        "flags": "d"
+                      },
+                      "lvB6WtpFnF": {
+                        "id": "lvB6WtpFnF",
+                        "group": "Inputs",
+                        "key": "draft_AAGCDI",
+                        "value": {
+                          "error": false,
+                          "proxy": false,
+                          "check": false,
+                          "type": "boolean",
+                          "collection": false,
+                          "data": true,
+                          "available": [
+                            "boolean"
+                          ]
+                        },
+                        "required": true,
+                        "ref": false,
+                        "metadata": {
+                          "displayname": "Draft",
+                          "index": 1,
+                          "optional": false
+                        },
+                        "flags": "d"
+                      },
+                      "Mwgo3mlHmL": {
+                        "id": "Mwgo3mlHmL",
+                        "group": "Inputs",
+                        "key": "release_name_RQNLYR",
+                        "value": {
+                          "error": false,
+                          "proxy": false,
+                          "check": false,
+                          "type": "string",
+                          "collection": false,
+                          "data": "test",
+                          "available": [
+                            "string"
+                          ]
+                        },
+                        "required": true,
+                        "ref": false,
+                        "metadata": {
+                          "displayname": "Release Name",
+                          "index": 2,
+                          "optional": false
+                        },
+                        "flags": "d"
+                      },
+                      "DRZDeSrXZI": {
+                        "id": "DRZDeSrXZI",
+                        "group": "Inputs",
+                        "key": "tag_name_R24RNE",
+                        "value": {
+                          "error": false,
+                          "proxy": false,
+                          "check": false,
+                          "type": "string",
+                          "collection": false,
+                          "data": "test",
+                          "available": [
+                            "string"
+                          ]
+                        },
+                        "required": true,
+                        "ref": false,
+                        "metadata": {
+                          "displayname": "Tag Name",
+                          "index": 3,
+                          "optional": false
+                        },
+                        "flags": "d"
+                      },
+                      "5S1uy6HsAF": {
+                        "id": "5S1uy6HsAF",
+                        "group": "parameters",
+                        "key": "repository_HXXNHF",
+                        "value": {
+                          "error": false,
+                          "proxy": false,
+                          "check": false,
+                          "type": "string",
+                          "collection": false,
+                          "data": "ilaigd/okta-workflows-prod",
+                          "available": []
+                        },
+                        "required": false,
+                        "ref": false,
+                        "metadata": {
+                          "type": "dynamic",
+                          "method": {
+                            "channel": "githubfga_7d6c6e7a159145c184e7db1b128f5693",
+                            "operation": "getRepo",
+                            "key": "key",
+                            "value": "value"
+                          },
+                          "displayname": "Repository",
+                          "dependencies": [],
+                          "optional": false,
+                          "ordering": 0,
+                          "index": 4
+                        },
+                        "flags": "p"
+                      }
+                    }
+                  },
+                  "outputs": {
+                    "extensible": false,
+                    "rules": {},
+                    "groupRules": {
+                      "Outputs": {
+                        "extensible": false,
+                        "reserved": {},
+                        "index": 0,
+                        "type": "object"
+                      }
+                    },
+                    "data": {
+                      "pLWfIRTYJv": {
+                        "id": "pLWfIRTYJv",
+                        "group": "Outputs",
+                        "key": "release_8OWSWP",
+                        "value": {
+                          "error": false,
+                          "type": "object",
+                          "collection": false,
+                          "data": {},
+                          "available": [
+                            "object"
+                          ]
+                        },
+                        "ref": false,
+                        "metadata": {
+                          "displayname": "Release",
+                          "index": 0
+                        }
+                      }
+                    }
+                  },
+                  "runtime": {},
+                  "display": {}
+                }
+              },
+              "pins": {}
+            },
+            {
+              "joins": {},
+              "address": "root:kernel:control:0.0.1:callable",
+              "parents": {
+                "version": {
+                  "address": "root:kernel:control:0.0.1",
+                  "key": "0.0.1",
+                  "data": {
+                    "name": "0.0.1"
+                  }
+                },
+                "channel": {
+                  "address": "root:kernel:control",
+                  "key": "control",
+                  "data": {
+                    "name": "control"
+                  }
+                }
+              },
+              "uuid": "yaJIbZgVY",
+              "branches": {},
+              "node": {
+                "key": "callable",
+                "data": {
+                  "name": "Helper Flow"
+                },
+                "model": {
+                  "type": "method",
+                  "_v": 2,
+                  "key": "callable",
+                  "executable": false,
+                  "displayed": true,
+                  "async": false,
+                  "cooperative": false,
+                  "mirrored": true,
+                  "inlined": false,
+                  "dependencies": [],
+                  "timeout": 30000,
+                  "idempotent": false,
+                  "monitor": false,
+                  "webhook": false,
+                  "webhookList": false,
+                  "webhookConditions": false,
+                  "mobile": false,
+                  "hooks": {},
+                  "policy": {
+                    "error": {
+                      "type": "finish"
+                    }
+                  },
+                  "metadata": {
+                    "id": null,
+                    "name": "Helper Flow",
+                    "description": "Start a Flow that executes on-demand, i.e. called by another Flow or via the Invoke API."
+                  },
+                  "meta": {},
+                  "config": null,
+                  "partnerChannelKeys": null,
+                  "inputs": {
+                    "extensible": true,
+                    "rules": {
+                      "*": {
+                        "types": [
+                          "*"
+                        ],
+                        "collection": "*"
+                      }
+                    },
+                    "groupRules": {
+                      "body": {
+                        "type": "object",
+                        "reserved": {},
+                        "extensible": true
+                      },
+                      "headers": {
+                        "type": "object",
+                        "reserved": {
+                          "Content-Type": "string"
+                        },
+                        "extensible": true
+                      },
+                      "query": {
+                        "type": "object",
+                        "reserved": {},
+                        "extensible": true
+                      }
+                    },
+                    "data": {
+                      "jDCE8Lszid": {
+                        "id": "jDCE8Lszid",
+                        "group": "context",
+                        "key": "index",
+                        "value": {
+                          "error": false,
+                          "type": "number",
+                          "collection": false,
+                          "data": null,
+                          "available": []
+                        },
+                        "ref": false,
+                        "metadata": {
+                          "displayname": "Index",
+                          "index": 0
+                        },
+                        "required": false,
+                        "flags": "d"
+                      },
+                      "yjoh5xB5Py": {
+                        "id": "yjoh5xB5Py",
+                        "group": "context",
+                        "key": "parent",
+                        "value": {
+                          "error": false,
+                          "type": {
+                            "id": {
+                              "type": "string",
+                              "collection": false
+                            },
+                            "method": {
+                              "type": "string",
+                              "collection": false
+                            },
+                            "name": {
+                              "type": "string",
+                              "collection": false
+                            },
+                            "execution_id": {
+                              "type": "string",
+                              "collection": false
+                            },
+                            "wf_id": {
+                              "type": "string",
+                              "collection": false
+                            },
+                            "root_execution_id": {
+                              "type": "string",
+                              "collection": false
+                            },
+                            "root_wf_id": {
+                              "type": "string",
+                              "collection": false
+                            }
+                          },
+                          "collection": false,
+                          "data": null,
+                          "available": []
+                        },
+                        "ref": false,
+                        "metadata": {
+                          "displayname": "Caller",
+                          "collapsed": true,
+                          "index": 1
+                        },
+                        "required": false,
+                        "flags": "d"
+                      },
+                      "0tZs0nOgDc": {
+                        "id": "0tZs0nOgDc",
+                        "group": "context",
+                        "key": "error",
+                        "value": {
+                          "error": false,
+                          "type": {
+                            "message": {
+                              "type": "string",
+                              "collection": false
+                            },
+                            "method": {
+                              "type": "string",
+                              "collection": false
+                            },
+                            "flo": {
+                              "type": "number",
+                              "collection": false
+                            },
+                            "execution": {
+                              "type": "string",
+                              "collection": false
+                            }
+                          },
+                          "collection": false,
+                          "data": null,
+                          "available": []
+                        },
+                        "ref": false,
+                        "metadata": {
+                          "displayname": "Error",
+                          "collapsed": true,
+                          "index": 2
+                        },
+                        "required": false,
+                        "flags": "d"
+                      },
+                      "tuoEPypRif": {
+                        "id": "tuoEPypRif",
+                        "group": "context",
+                        "key": "execution_id",
+                        "value": {
+                          "error": false,
+                          "type": "string",
+                          "collection": false,
+                          "data": null,
+                          "available": []
+                        },
+                        "ref": false,
+                        "metadata": {
+                          "displayname": "Execution ID",
+                          "index": 3
+                        },
+                        "required": false,
+                        "flags": "d"
+                      }
+                    }
+                  },
+                  "outputs": {
+                    "extensible": true,
+                    "rules": {
+                      "*": {
+                        "types": [
+                          "*"
+                        ],
+                        "collection": "*"
+                      }
+                    },
+                    "data": {
+                      "rIUb-ve9D": {
+                        "id": "rIUb-ve9D",
+                        "group": "context",
+                        "key": "index",
+                        "value": {
+                          "error": false,
+                          "type": "number",
+                          "collection": false,
+                          "data": null,
+                          "available": []
+                        },
+                        "ref": false,
+                        "metadata": {
+                          "displayname": "Index",
+                          "index": 0
+                        }
+                      },
+                      "79gBegm9My": {
+                        "id": "79gBegm9My",
+                        "group": "context",
+                        "key": "parent",
+                        "value": {
+                          "error": false,
+                          "type": {
+                            "id": {
+                              "type": "string",
+                              "collection": false
+                            },
+                            "method": {
+                              "type": "string",
+                              "collection": false
+                            },
+                            "name": {
+                              "type": "string",
+                              "collection": false
+                            },
+                            "execution_id": {
+                              "type": "string",
+                              "collection": false
+                            },
+                            "wf_id": {
+                              "type": "string",
+                              "collection": false
+                            },
+                            "root_execution_id": {
+                              "type": "string",
+                              "collection": false
+                            },
+                            "root_wf_id": {
+                              "type": "string",
+                              "collection": false
+                            }
+                          },
+                          "collection": false,
+                          "data": null,
+                          "available": []
+                        },
+                        "ref": false,
+                        "metadata": {
+                          "displayname": "Caller",
+                          "collapsed": true,
+                          "index": 1
+                        }
+                      },
+                      "K3aaflnPxO": {
+                        "id": "K3aaflnPxO",
+                        "group": "context",
+                        "key": "error",
+                        "value": {
+                          "error": false,
+                          "type": {
+                            "message": {
+                              "type": "string",
+                              "collection": false
+                            },
+                            "method": {
+                              "type": "string",
+                              "collection": false
+                            },
+                            "flo": {
+                              "type": "number",
+                              "collection": false
+                            },
+                            "execution": {
+                              "type": "string",
+                              "collection": false
+                            }
+                          },
+                          "collection": false,
+                          "data": null,
+                          "available": []
+                        },
+                        "ref": false,
+                        "metadata": {
+                          "displayname": "Error",
+                          "collapsed": true,
+                          "index": 2
+                        }
+                      },
+                      "0BwnlAGIur": {
+                        "id": "0BwnlAGIur",
+                        "group": "context",
+                        "key": "execution_id",
+                        "value": {
+                          "error": false,
+                          "type": "string",
+                          "collection": false,
+                          "data": null,
+                          "available": []
+                        },
+                        "ref": false,
+                        "metadata": {
+                          "displayname": "Execution ID",
+                          "index": 3
+                        }
+                      }
+                    },
+                    "groupRules": {
+                      "context": {
+                        "extensible": false
+                      }
+                    }
+                  },
+                  "runtime": {}
+                }
+              },
+              "pins": {}
+            }
+          ],
+          "model": {},
+          "orderings": {
+            "KLW3CuL7q": [
+              "yaJIbZgVY",
+              "QZivnijZ2"
+            ],
+            "e8JbITFawC": [
+              "QZivnijZ2",
+              "rlmOvlN1_"
+            ],
+            "OjjKnfRHqX": [
+              "rlmOvlN1_",
+              "aby4ExE7E"
+            ]
+          },
+          "cron": {},
+          "security_level": null,
+          "log": true,
+          "inheritLog": true,
+          "scheduled": false,
+          "group": "7f48e5f7-0214-4942-b798-a5b6c6ab21b8",
+          "templateName": null,
+          "templateFlowKey": null,
+          "connector_method_meta": {
+            "inputs": {},
+            "outputs": {},
+            "options": {}
+          },
+          "monitor_flo": false,
+          "actionId": null,
+          "active_version_external_id": "01KXZY81P4H3Y7CYXPHVZZ81WJ",
+          "apiSpecMethod": null,
+          "apiSpecRoute": null,
+          "projectApiSpecId": null
+        }
+      }
+    },
+    "configs": {
+      "0795d6ca-ae06-413e-bd32-0aab37e20502": {
+        "id": "0795d6ca-ae06-413e-bd32-0aab37e20502",
+        "name": "Github FGA",
+        "module": "githubfga_7d6c6e7a159145c184e7db1b128f5693",
+        "data": null
+      }
+    },
+    "tables": {},
+    "groups": {
+      "7f48e5f7-0214-4942-b798-a5b6c6ab21b8": {
+        "id": "7f48e5f7-0214-4942-b798-a5b6c6ab21b8",
+        "data": {
+          "name": "Flows",
+          "description": "",
+          "media_uri": "",
+          "path": "",
+          "code": "ORG_SHARED",
+          "blob": {}
+        }
+      }
+    }
+  }
+}

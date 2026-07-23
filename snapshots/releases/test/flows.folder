@@ -1,0 +1,29 @@
+{
+  "type": "flopack",
+  "version": "1.6.0",
+  "created": "2026-07-20T14:14:28.887Z",
+  "flags": {
+    "auto-transform": true,
+    "looseBooleans": true,
+    "looseStrings": true,
+    "looseNulls": true
+  },
+  "data": {
+    "flos": {},
+    "configs": {},
+    "tables": {},
+    "groups": {
+      "a7a9737c-a7dc-4212-9b24-b9e897a649ca": {
+        "id": "a7a9737c-a7dc-4212-9b24-b9e897a649ca",
+        "data": {
+          "name": "Flows",
+          "description": "",
+          "media_uri": "",
+          "path": "",
+          "code": "ORG_SHARED",
+          "blob": {}
+        }
+      }
+    }
+  }
+}
