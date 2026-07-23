@@ -350,7 +350,7 @@
                           "check": false,
                           "type": "boolean",
                           "collection": false,
-                          "data": true,
+                          "data": false,
                           "available": [
                             "boolean"
                           ]
