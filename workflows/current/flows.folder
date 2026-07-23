@@ -12,7 +12,7 @@
     "flos": {
       "15120703-1c86-4345-aeba-38b395ec65cd": {
         "id": "15120703-1c86-4345-aeba-38b395ec65cd",
-        "name": "TestFlow",
+        "name": "Export Okta Workflows to GitHub Release",
         "description": "",
         "data": {
           "id": null,
@@ -130,7 +130,7 @@
                         "value": {
                           "type": "string",
                           "collection": false,
-                          "data": "Hello World",
+                          "data": "Creates a draft GitHub release for exported Okta Workflows artifacts.",
                           "available": [],
                           "error": false
                         },
@@ -236,8 +236,8 @@
                   "runtime": {},
                   "display": {},
                   "comments": {
-                    "title": "TEST",
-                    "markdown": "123"
+                    "title": "Export Okta Workflows to GitHub Release",
+                    "markdown": "Used by the staging-to-main PR review demo."
                   }
                 }
               },
@@ -374,7 +374,7 @@
                           "check": false,
                           "type": "string",
                           "collection": false,
-                          "data": "test",
+                          "data": "staging-okta-workflows-export",
                           "available": [
                             "string"
                           ]
@@ -398,7 +398,7 @@
                           "check": false,
                           "type": "string",
                           "collection": false,
-                          "data": "test",
+                          "data": "staging-okta-workflows-export",
                           "available": [
                             "string"
                           ]
